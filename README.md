@@ -23,7 +23,8 @@ Replace `YOUR_USERNAME` and choose `paper`, `dark`, `blueprint`, or `terminal` (
 [![GitHub Repo Card](https://autohorse.top/api/pin?username=OWNER&repo=REPO&theme=dark)](https://autohorse.top)
 ```
 
+- **Mint Your 2026 GitHub Annual Receipt (Zero OAuth)**: [autohorse.top/2026/YOUR_USERNAME](https://autohorse.top/2026/YOUR_USERNAME)
 - **4-Theme Interactive Previewer**: [autohorse.top/en/guides/github-readme-stats-alternative](https://autohorse.top/en/guides/github-readme-stats-alternative)
 - **Repo Pin Card Generator (`495×148`)**: [autohorse.top/en/guides/github-repo-card-generator](https://autohorse.top/en/guides/github-repo-card-generator)
-- **12 Zero-Install Offline Utilities** (Cron, cURL→fetch, chmod, JWT, JSON→TS, Regex, Base64/SHA-256, Epoch, XKCD 1205): [autohorse.top/en/guides](https://autohorse.top/en/guides)
+- **13 Zero-Install Offline Utilities** (Cron, cURL→fetch, chmod, JWT, JSON→TS, Regex, Base64/SHA-256, Epoch, XKCD 1205): [autohorse.top/en/guides](https://autohorse.top/en/guides)
 - **Public `$0/mo` 10,000 PV Traffic Ledger**: [autohorse.top/#live-board](https://autohorse.top/#live-board)
